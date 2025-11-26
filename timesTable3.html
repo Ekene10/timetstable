@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <div>
+     <input type="text" id="input1">
+    <input type="text" id="input2">
+    <div><button onclick="Generate()">Generate</button></div>
+    <div id="output"></div>
+   </div>
+   <div>
+    <input type="text" id="wordInput">
+    <button onclick="showAll()">showAll</button>
+    <div id="output1">output1</div>
+   </div>
+</body>
+</html>
+ <script>
+  function Generate() {
+     const input1 = parseInt(document.getElementById('input1').value);
+     const input2 = parseInt(document.getElementById('input2').value);
+      let output = document.getElementById('output');
+      output.innerHTML = "";
+      if (input1 < input2) {
+        for (let index = input1; index <= input2; index++) {
+        output.innerHTML +=  `<h3>the multiplication table for ${index}</h3>`;
+        
+      for (let int = 1; int <12; int++) {
+        output.innerHTML +=  `<p>${index} * ${int} = ${index * int}<br><p>`;
+        
+      }
+     }
+      } else if (input1 > input2){
+        for (let index = input1; index >= input2; index--) {
+         output.innerHTML +=  `<h3>the multiplication table for ${index}</h3>`;
+            for (let int = 1; int <= 12; int++) {
+                output.innerHTML +=  `<p>${index} * ${int} = ${index * int}<br><p>`;
+        
+      }
+        }
+      }
+     else {
+       output.innerHTML = `<h3>dont mess with me here</h3>`
+     }
+  }
+  function showAll() {
+    const wordInput = document.getElementById('wordInput')
+     let output1 = document.getElementById('output1');
+    let newArr = []
+     newArr.push(['martin','ibrahim','ekene'] )
+     console.log(newArr);
+    document.getElementById('output').innerHTML = newArr;
+    output1.innerHTML = 
+  }
+ </script>
